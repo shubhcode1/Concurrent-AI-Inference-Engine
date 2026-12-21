@@ -1,0 +1,50 @@
+2026-12-17 06:21:17,775 | INFO | app.main | Starting application
+2026-12-17 06:21:18,336 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-17 06:21:18,630 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english "HTTP/1.1 200 OK"
+2026-12-17 06:21:19,401 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-17 06:21:19,403 | WARNING | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-17 06:21:19,555 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/714eb0fa89d2f80546fda750413ed43d93601a13/config.json?%2Fdistilbert%2Fdistilbert-base-uncased-finetuned-sst-2-english%2Fresolve%2F714eb0fa89d2f80546fda750413ed43d93601a13%2Fconfig.json=&etag=%22b57fe5dfcb8ec3f9bab35ed427c3434e3c7dd1ba%22 "HTTP/1.1 200 OK"
+2026-12-17 06:21:20,552 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/model.safetensors "HTTP/1.1 200 OK"
+2026-12-17 06:21:20,978 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/xet-read-token/714eb0fa89d2f80546fda750413ed43d93601a13 "HTTP/1.1 200 OK"
+2026-12-17 06:47:53,688 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-17 06:47:53,744 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/714eb0fa89d2f80546fda750413ed43d93601a13/tokenizer_config.json?%2Fdistilbert%2Fdistilbert-base-uncased-finetuned-sst-2-english%2Fresolve%2F714eb0fa89d2f80546fda750413ed43d93601a13%2Ftokenizer_config.json=&etag=%223ed34255a7cb8e6706a8bb21993836e99e7b959f%22 "HTTP/1.1 200 OK"
+2026-12-17 06:47:54,040 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-17 06:47:54,511 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-17 06:47:54,857 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-12-17 06:47:54,901 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/714eb0fa89d2f80546fda750413ed43d93601a13/vocab.txt?%2Fdistilbert%2Fdistilbert-base-uncased-finetuned-sst-2-english%2Fresolve%2F714eb0fa89d2f80546fda750413ed43d93601a13%2Fvocab.txt=&etag=%22fb140275c155a9c7c5a3b3e0e77a9e839594a938%22 "HTTP/1.1 200 OK"
+2026-12-17 06:47:55,882 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/tokenizer.json "HTTP/1.1 404 Not Found"
+2026-12-17 06:47:56,125 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-17 06:47:56,402 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-17 06:47:56,672 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-17 06:47:57,027 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/processor_config.json "HTTP/1.1 404 Not Found"
+2026-12-17 06:47:57,657 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-17 06:47:59,028 | INFO | httpx2 | HTTP Request: HEAD https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english/resolve/714eb0fa89d2f80546fda750413ed43d93601a13/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-17 06:49:10,711 | INFO | app.services.inference | Prediction successful | latency=290.76 ms
+2026-12-17 06:50:19,604 | INFO | app.services.inference | Prediction successful | latency=17.38 ms
+2026-12-17 06:51:32,179 | INFO | app.services.inference | Cache hit
+2026-12-17 06:54:26,333 | INFO | app.services.inference | Prediction successful | latency=30.58 ms
+2026-12-17 06:54:26,369 | INFO | app.services.inference | Prediction successful | latency=65.51 ms
+2026-12-17 06:54:26,398 | INFO | app.services.inference | Prediction successful | latency=93.80 ms
+2026-12-17 06:54:26,431 | INFO | app.services.inference | Prediction successful | latency=126.97 ms
+2026-12-17 06:54:26,468 | INFO | app.services.inference | Prediction successful | latency=162.94 ms
+2026-12-17 06:54:26,496 | INFO | app.services.inference | Prediction successful | latency=191.04 ms
+2026-12-17 06:54:26,531 | INFO | app.services.inference | Prediction successful | latency=226.37 ms
+2026-12-17 06:54:26,575 | INFO | app.services.inference | Prediction successful | latency=270.10 ms
+2026-12-17 06:54:26,613 | INFO | app.services.inference | Prediction successful | latency=308.00 ms
+2026-12-17 06:54:26,652 | INFO | app.services.inference | Prediction successful | latency=346.54 ms
+2026-12-17 06:54:26,695 | INFO | app.services.inference | Prediction successful | latency=389.48 ms
+2026-12-17 06:54:26,750 | INFO | app.services.inference | Prediction successful | latency=444.60 ms
+2026-12-17 06:54:26,790 | INFO | app.services.inference | Prediction successful | latency=484.53 ms
+2026-12-17 06:54:26,844 | INFO | app.services.inference | Prediction successful | latency=537.84 ms
+2026-12-17 06:54:26,903 | INFO | app.services.inference | Prediction successful | latency=596.53 ms
+2026-12-17 06:54:26,957 | INFO | app.services.inference | Prediction successful | latency=650.62 ms
+2026-12-17 06:54:27,022 | INFO | app.services.inference | Prediction successful | latency=715.29 ms
+2026-12-17 06:54:27,074 | INFO | app.services.inference | Prediction successful | latency=767.89 ms
+2026-12-17 06:54:27,161 | INFO | app.services.inference | Prediction successful | latency=855.00 ms
+2026-12-17 06:54:27,236 | INFO | app.services.inference | Prediction successful | latency=929.47 ms
+2026-12-17 06:55:35,367 | INFO | app.main | Application stopped
+2026-12-18 14:11:31,633 | INFO | app.main | Starting application
+2026-12-18 14:11:33,479 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-18 14:11:34,105 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english "HTTP/1.1 200 OK"
+2026-12-18 14:11:35,367 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-18 14:11:35,647 | INFO | httpx2 | HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased-finetuned-sst-2-english/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
